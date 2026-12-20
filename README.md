@@ -20,6 +20,33 @@ Read every skill that matches the task. There is no limit.
 | plain-reply | Every reply |
 | output-clarity | Every reply |
 | output-quality | Every task |
+| i-have-adhd | Every reply |
+| skill-arms | Every task. Names the source skill to open |
+| claude-skill-guide | Writing or changing a skill |
+| awesome-copilot-skills | A Copilot skill catalog |
+| davidondrej-skills | Ask then build, a handoff, or a skill review |
+| icm-architect | A folder or a process |
+| claude-obsidian | Cited notes |
+| ponytail | Every code change |
+| ecc | Plan, test, implement, review, verify |
+| rust-anything | A Rust port |
+| markitdown | A PDF, spreadsheet, or document |
+| book-to-skill | A book he owns, kept as a skill |
+| graphify | How files connect |
+| headroom | A long tool dump |
+| timesfm | A forecast |
+| path-shadowing | A path comparison |
+| hftbacktest | An order-book replay |
+| nautilus-trader | A research simulation |
+| mirofish | A multi-agent what-if |
+| ssr-ratings | A synthetic Likert rating |
+| watch-skill | A recording, or whether a run worked |
+| free-computer-use | A browser task he asked to drive |
+| ultimate-web-scraper | A public page he can already open |
+| clouds-against-humanity | Zero trust or a cloud homelab |
+| rea | How a public library or his own program works |
+| reverse-engineer-anything | The topic page, as a reading list |
+| strix | A security question about code he owns |
 | pylance | Python, a type, an import, or a diagnostic |
 | powershell | A PowerShell script or the Windows VM |
 | sci-lib | NumPy, pandas, SciPy, or a numeric check |

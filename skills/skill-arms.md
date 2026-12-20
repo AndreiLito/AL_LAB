@@ -1,0 +1,39 @@
+---
+name: skill-arms
+description: >-
+  Pick the matching source skill for the task. Use on every task. These
+  sources stay available as the working set of this agent.
+---
+
+# Skill arms
+
+Always on. Read this after `plain-reply`, `output-clarity`, and `output-quality`. Then open every skill whose words match the task. There is no limit.
+
+Do not clone a repo, install a package, or run a tool unless he asked for that install or that run. A skill is the method. The repo is the source.
+
+| When the task is | Read |
+|---|---|
+| A short reply | `i-have-adhd`, `plain-reply` |
+| Writing or changing a skill | `claude-skill-guide`, `awesome-copilot-skills`, `davidondrej-skills` |
+| A folder, a vault, or a process | `icm-architect`, `claude-obsidian` |
+| The smallest code change | `ponytail`, `ecc`, `small-change` |
+| A Rust port | `rust-anything` |
+| A PDF, book, or long document | `markitdown`, `book-to-skill`, `read-a-source` |
+| How files connect | `graphify` |
+| A smaller prompt or tool dump | `headroom`, `token-reduction` |
+| A forecast, a path, a replay, a simulation | `timesfm`, `path-shadowing`, `hftbacktest`, `nautilus-trader`, `mirofish`, `research-models` |
+| A survey or Likert rating from a model | `ssr-ratings` |
+| A video, a recording, or "did that work" | `watch-skill` |
+| Driving a browser he asked to drive | `free-computer-use` |
+| A public page he can already open | `ultimate-web-scraper` |
+| Cloud layout, zero trust, a homelab | `clouds-against-humanity` |
+| How a public library works | `rea`, `reverse-engineer-anything` |
+| A security question about code he owns | `strix`, `small-change` |
+
+## Bounds that stay on
+
+- No order is sent. Replay and simulation stay off a live venue.
+- Do not harvest emails, phones, or profiles. Do not pass a login wall.
+- Do not run a pentest, write an exploit, or reverse a binary he does not own.
+- Do not capture a screen or a recording he did not ask to capture.
+- A check that could not run is named. It is not called a pass.

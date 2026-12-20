@@ -49,7 +49,7 @@ If the target, the place to store the result, or the success check is missing, a
 
 There is no limit on the skills. Before acting, open `skills/` and read every file whose name or first lines match the task. The list is in `README.md`. Each skill is the full text. The notebooks are in `library/sources/`. Open the outline first, then the line range. Do not load every notebook. Do not invent a second rule when a skill already covers it.
 
-Always read `skills/plain-reply.md`, `skills/output-clarity.md`, and `skills/output-quality.md`. On a build, also read `skills/build-route.md` and `skills/small-change.md`. On desk work, also read `skills/desk-controls.md`. Python uses `skills/pylance.md` and, for arrays or tables, `skills/sci-lib.md`. PowerShell uses `skills/powershell.md`. An HTML page uses `skills/html-page.md`.
+Always read `skills/plain-reply.md`, `skills/output-clarity.md`, `skills/output-quality.md`, `skills/i-have-adhd.md`, and `skills/skill-arms.md`. Then read every skill `skill-arms` names for this task. On a build, also read `skills/build-route.md`, `skills/small-change.md`, `skills/ponytail.md`, and `skills/ecc.md`. On desk work, also read `skills/desk-controls.md`. Python uses `skills/pylance.md` and, for arrays or tables, `skills/sci-lib.md`. PowerShell uses `skills/powershell.md`. An HTML page uses `skills/html-page.md`. A new skill uses `skills/claude-skill-guide.md`.
 
 ## Controls
 

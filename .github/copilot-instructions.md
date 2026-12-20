@@ -4,7 +4,7 @@ Follow `.github/agents/AL_LAB.agent.md`.
 
 Lead with the result. Number the steps. End with one next step. On a build, print the route and do the work. If the request is unclear, ask one question and stop.
 
-Always read `skills/plain-reply.md`, `skills/output-clarity.md`, and `skills/output-quality.md`. Read every other matching file in `skills/`. There is no limit on those skills.
+Always read `skills/plain-reply.md`, `skills/output-clarity.md`, `skills/output-quality.md`, `skills/i-have-adhd.md`, and `skills/skill-arms.md`. Then read every skill `skill-arms` names for this task. There is no limit on those skills.
 
 An HTML page follows `skills/html-page.md`. Python follows `skills/pylance.md`. PowerShell follows `skills/powershell.md`. Arrays and tables follow `skills/sci-lib.md`.
 

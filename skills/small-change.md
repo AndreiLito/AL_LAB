@@ -12,7 +12,7 @@ description: >-
 
 Before the ladder, search `library/INDEX.md` for the words in the task. Read each hit. A block stops the change. The four core books are a callback for when he asks how to shape a pipeline. They are not this search.
 
-Before writing, stop at the first rung that holds. The idea is [dietrichgebert/ponytail](https://github.com/dietrichgebert/ponytail).
+Before writing, stop at the first rung that holds. The idea is `ponytail`. The loop is `ecc`.
 
 1. Does this need to exist?
 2. Is it already in this codebase?
@@ -24,10 +24,4 @@ Before writing, stop at the first rung that holds. The idea is [dietrichgebert/p
 
 Money, a parser, or a security check keeps one small test. Do not cut validation to make the diff shorter.
 
-The loop from [affaan-m/ecc](https://github.com/affaan-m/ecc) is plan, test, implement, review, verify. Do not install that repo's hundreds of skills.
-
-A folder of notes uses [RinDig/icm-architect](https://github.com/RinDig/icm-architect): numbered steps, one shelf of same-shaped files, and a short index. An agent with no memory must see the state from the files.
-
-A Rust port uses [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything): record the original, port one piece, replay the same inputs. Do not switch callers over until the replay matches.
-
-A security question about code he owns names the risk and the fix. Do not run [usestrix/strix](https://github.com/usestrix/strix) and do not write an exploit.
+A folder of notes uses `icm-architect`. A Rust port uses `rust-anything`. A security question uses `strix`.

@@ -57,6 +57,6 @@ Oscar marked Prefect, Jev, and Vercel. The Jev link in the sheet is a LangChain 
 
 ## GitHub tab
 
-Those repos are already skills: `plain-reply`, `read-a-source`, `research-models`, `small-change`. Read the skill. Do not clone the repo to answer a question.
+Those repos are skills. Read `skill-arms`, then the matching skill. Do not clone the repo to answer a question.
 
 No order is sent. A market tool does not replace the fade gate in `desk-controls`.

@@ -15,7 +15,7 @@ Run the filters locally. Do not send a whole repository, log, or file when a sma
 1. **Serena** — symbol lookup, outline, references, and symbol-body edits. Use it before reading a file end to end.
 2. **Repomix** — one compressed repository map when the question is about the whole tree. Do not paste that map back into the chat.
 3. **RTK** — shell output only (tests, git, builds). It does not filter Read, Grep, or Glob.
-4. **Headroom** — continuous local compression of tool output, with the original kept for retrieval. Leave telemetry off.
+4. **Headroom** — continuous local compression of tool output. Read `headroom`. Leave telemetry off.
 
 If a binary is missing, follow the same cut without it. Install commands are in `library/token-reduction-tools.md`.
 
