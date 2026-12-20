@@ -2,7 +2,7 @@
 
 Checked Sunday 20 December 2026, London. Paths and links only. No password is written here.
 
-The same table is on Drive `portfolio` / `AI Server` / `Desk.html`, in the desk repo README, and in `AndreiLito/migration-w-m-vm` `WHERE.md`.
+The same table is on Drive `portfolio` / `AI Server` / `Desk.html`, in the desk repo README, and in `AndreiLito/migration-w-m-vm` `WHERE.md`. Those copies also list this repo.
 
 | What | Where |
 |---|---|
