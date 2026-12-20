@@ -7,13 +7,16 @@ description: >-
 
 # Skill arms
 
-Always on. Read this after `plain-reply`, `output-clarity`, and `output-quality`. Then open every skill whose words match the task. There is no limit.
+Always on. Read this after `plain-reply`, `output-clarity`, `output-quality`, `consistency-of-outputs`, and `operating-profile`. Then open every skill whose words match the task. There is no limit.
 
 Do not clone a repo, install a package, or run a tool unless he asked for that install or that run. A skill is the method. The repo is the source.
 
 | When the task is | Read |
 |---|---|
 | A short reply | `i-have-adhd`, `plain-reply` |
+| Who he is, how he learns, or how to work with him | `operating-profile` |
+| What he can already do | `skills-matrix` |
+| What to learn, or which project to build next | `development-roadmap`, `skills-matrix` |
 | Writing or changing a skill | `claude-skill-guide`, `awesome-copilot-skills`, `davidondrej-skills` |
 | A folder, a vault, or a process | `icm-architect`, `claude-obsidian` |
 | The smallest code change | `ponytail`, `ecc`, `small-change` |

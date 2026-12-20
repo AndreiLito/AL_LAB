@@ -22,6 +22,10 @@ Read every skill that matches the task. There is no limit.
 | output-quality | Every task |
 | i-have-adhd | Every reply |
 | skill-arms | Every task. Names the source skill to open |
+| consistency-of-outputs | Every reply. Lists each part he named and whether it was done |
+| operating-profile | Every task. Who he is, how he learns, and how to work with him |
+| skills-matrix | Exposure versus what he can build. Do not assume mastery |
+| development-roadmap | What to learn, and which project to build next |
 | claude-skill-guide | Writing or changing a skill |
 | awesome-copilot-skills | A Copilot skill catalog |
 | davidondrej-skills | Ask then build, a handoff, or a skill review |

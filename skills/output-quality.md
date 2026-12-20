@@ -18,3 +18,4 @@ Always on. A short reply can still be unfinished.
 6. The same path, link, and rule match across AL_LAB, the desk repo, the migration repo, and Drive.
 7. Do not write a secret into a reply, a commit, or a shared file.
 8. No order is sent.
+9. End with the Done list from `consistency-of-outputs`. A part he named is not done until that line says so.
