@@ -37,6 +37,12 @@ Read every skill that matches the task. There is no limit.
 | mac-mini | Control this Mac from the phone |
 | stack-pass | Review the desk and fix one gap |
 | token-reduction | Every coding task |
+| html-page | An HTML page, a market overview, or a desk note |
+| google-drive | A Drive search, read, create, or move |
+| thesis | Whether a name is still a buy |
+| research | One new fact before a suggestion |
+| risk | The 60-day hold |
+| execution | The paper ticket. No order is sent. |
 | agent-sdk-cli | Any agent-sdk command |
 | agent-sdk-framework-map | An Agent SDK project |
 | agent-sdk-create-agent | Create or scaffold an agent |
@@ -50,6 +56,10 @@ Read every skill that matches the task. There is no limit.
 | agent-sdk-setup-slack | Slack |
 | agent-sdk-setup-teams | Microsoft Teams |
 | agent-sdk-migrate-v2 | An early-alpha Agent SDK project |
+
+Each skill file is the full text, not a summary. The notebooks, the outlines, the catalog, and the shelf are in `library/`. Open the outline first, then the line range. Do not load every notebook.
+
+Spending figures stay on the Mac. They are not in this repository.
 
 ## Where
 

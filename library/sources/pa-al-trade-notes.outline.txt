@@ -1,0 +1,60 @@
+1|# PA AL and Trade Notes
+5|## The other part
+15|## **1\. Investment knowledge graph**
+36|## **2\. Automated investment data discovery**
+52|## **3\. Investment workflow intelligence**
+71|## **4\. Proprietary data asset development**
+90|## **5\. Self-service investment intelligence platform**
+100|## **What I would actually sell**
+104|# **Investment Intelligence Infrastructure**
+198|## 2026 for the below
+265|### Partially simulated predictor: (non factor tied)
+314|# 2026 Plan:
+320|# Code
+326|# To do:
+336|### **Dragging:**
+362|## Longer term:
+368|## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+373|### Buying:
+463|### Products- commodities:
+472|# **\*Funds to track: 13f**
+485|### Scion capital (michael Bury) \- [link](https://whalewisdom.com/filer/scion-asset-management-llc#google_vignette)
+487|###  **Long/short:**
+528|### **Macro:**
+556|###
+558|### **Long only:**
+618|###
+620|### **Private equity:**
+684|# **\*Economic & Financial Research:**
+686|### Indicators about economy \- clean up
+714|### Trackers sites:
+725|### Security analysis: \- Tracker
+740|### Screening for ideas: criteria long
+795|### Valuation:
+811|#
+813|# **\*Strategies**
+876|#
+878|# **\*Asset allocation:**
+891|## Capital allocation activity:
+907|## Investment thesis:
+920|## Investment philosophy:
+925|## Trading philosophy:
+954|### Risk management:
+1036|### Investing client conversations:
+1063|# **Instruments** \- choices
+1065|### ETFs:
+1072|### Bonds
+1080|###
+1082|### Equities:
+1120|### sRussian stocks:
+1135|#
+1137|# **Tech/execution**
+1191|## **Python**:
+1209|## **SQL**:
+1214|## **Excel**
+1249|# Archive:
+1330|## **Data sources (other)**
+1356|## **Trends:**
+1363|# **Lectures**:
+1396|## **Introduction to machine learning \- MIT**
+1400|## **Bad ideas \- uninvestible (for now at least):**

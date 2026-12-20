@@ -1,0 +1,42 @@
+1|# Financial Knowledge
+50|## AI
+69|## **To add:**
+77|# Dragging
+94|## **Bayesian model:**
+131|# All
+133|### Book references & to read
+140|## **Instruments & platforms & derivatives**
+168|### Equity classes:
+213|## **\*Fixed income**
+372|### Market:
+377|## **\*Options:**
+395|## **\*Financial Terms**
+409|### Fund structures:
+460|### Regulatory Bodies:
+513|## **\*Strategies**
+566|## **\*Trading**
+732|### **Trading strategies:**
+777|### Systematic trading:
+798|### Techniques and orders:
+988|## **\*Math**
+1083|### **Machine learning/ predictive sequencing:**
+1210|### Regressions:
+1272|## **\*Greeks:**
+1294|### **Performance evaluation:**
+1310|### Asset management specific knowledge:
+1569|##
+1571|## **\*Programming**
+1642|### Machine learning:
+1692|## \*Data/ soft:
+1821|## **Hardware**:
+1879|### Continued:
+1892|## **\* All other industry/business terms**
+1980|## **Accounting:**
+2100|## **Articles**:
+2104|###
+2106|### Words/ abbreviations
+2220|## \* Archive:
+2248|# ![][image27]![][image28]
+2262|### Source files:
+2320|## Quotes
+2336|## **Taxes;**

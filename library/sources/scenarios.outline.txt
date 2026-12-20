@@ -1,0 +1,157 @@
+1|# Scenarios and examples
+74|## 2026/2027:
+148|# Writing about the current experience:
+277|### **AI systems deployed end-to-end**
+325|### **Core technical skills**
+340|### **Platforms & tools**
+352|### **AI / modern development**
+362|### **Investment/data domain**
+372|### **Engineering practices**
+549|### To try and do in Schroders:
+561|### To learn: December 2026:
+594|## Good manager:
+607|### How to get a mentor:
+614|# Kofi Advise: July 2026\.
+641|## Current role early summary:
+663|### What I should be driving in the next 3-4 years.
+676|### Anthropic motivation letter:
+687|## **Mohammed advice:**
+705|##
+707|# **Move into a new role from current role:**
+749|### Communication in this stage:
+805|# **To sort: questions**
+861|### ***Salary negotiation \- RAM***  {#salary-negotiation---ram}
+890|# Unsorted:
+895|### **CV changes / additions\]\]** {#cv-changes-/-additions]]}
+978|# \*Table of Content: {#*table-of-content:}
+1228|#
+1230|#
+1236|## **Prior to the interview:**  {#prior-to-the-interview:}
+1244|###
+1262|### **\* To learn:**   {#*-to-learn:}
+1278|### **\*Target experience:**  as of 01/10/2024 {#*target-experience:-as-of-01/10/2024}
+1320|# Examples/Guidance  {#examples/guidance}
+1331|## How to tell a story:  {#how-to-tell-a-story:}
+1353|##  Ex 1: Resilience {#ex-1:-resilience}
+1363|## Ex 2:  Why are you looking to leave your current role {#ex-2:-why-are-you-looking-to-leave-your-current-role}
+1378|## Ex 2.1: why are you leaving your company?  {#ex-2.1:-why-are-you-leaving-your-company?}
+1384|### 2.3: why are you looking at leaving your current role?
+1389|## Ex 3: Why you and not other candidates? {#ex-3:-why-you-and-not-other-candidates?}
+1399|## Ex 4: Why this company? {#ex-4:-why-this-company?}
+1416|## Ex 5: Motivation.What make you get out of bed every morning?  {#ex-5:-motivation.what-make-you-get-out-of-bed-every-morning?}
+1429|## Ex 6: Tell me more about yourself. {#ex-6:-tell-me-more-about-yourself.}
+1438|## Ex 7:  Why are you interested to become an Investment Analyst?  {#ex-7:-why-are-you-interested-to-become-an-investment-analyst?}
+1443|## Ex 8:What is something you wish you could have done differently if you had a chance? (engineers gate, bridgewater associates etc) {#ex-8:
+1456|## Ex 9: Describe your work ethic. {#ex-9:-describe-your-work-ethic.}
+1461|## Ex 10: What do you like most about working as Investment professional? {#ex-10:-what-do-you-like-most-about-working-as-investment-profess
+1466|##
+1468|## **Ex 11:** What you plan to achieve within the first 6 months at the role? Or longer  {#ex-11:-what-you-plan-to-achieve-within-the-first-
+1475|## **Ex** 12: Demonstrate how you took ownership in the past {#ex-12:-demonstrate-how-you-took-ownership-in-the-past}
+1479|## **Ex** 13: Examples from Fintechs  {#ex-13:-examples-from-fintechs}
+1508|## **Ex** 14: What is the hardest thing you worked on and how did you resolve it?  {#ex-14:-what-is-the-hardest-thing-you-worked-on-and-how-
+1521|## **Ex** 15: What are your salary expectations? {#ex-15:-what-are-your-salary-expectations?}
+1528|## **Ex** 16: What are your strengths and weaknesses? {#ex-16:-what-are-your-strengths-and-weaknesses?}
+1543|## **Ex** 17: what did you not like about your past job? {#ex-17:-what-did-you-not-like-about-your-past-job?}
+1552|## **Ex** 18: Why this role?this company basically  {#ex-18:-why-this-role?this-company-basically}
+1560|## **Ex** 19: Salary  {#ex-19:-salary}
+1564|## **Ex** 20: Why become a trader? {#ex-20:-why-become-a-trader?}
+1568|## **Ex** 21: What is the biggest challenge that you have encountered that you are most proud of?  (engineers gate, quadrature, jane street)
+1577|## **Ex** 22: why work in operations:  {#ex-22:-why-work-in-operations:}
+1584|## **Ex** 23: Why have you started this role:  {#ex-23:-why-have-you-started-this-role:}
+1588|## **Ex 24**: Why have you moved? {#ex-24:-why-have-you-moved?}
+1597|## **Ex** 25 What is the process of trade life cycle from execution to settlement? {#ex-25-what-is-the-process-of-trade-life-cycle-from-exec
+1612|## **Ex 26:** Can you explain the difference between equities, fixed income, derivatives, and other asset classes?\*\* {#ex-26:-can-you-expl
+1621|# Ops: {#ops:}
+1623|## **Ex 27**:  How do you ensure compliance with regulatory requirements during trade execution?\*\* {#ex-27:-how-do-you-ensure-compliance-w
+1630|## **Ex 28:** Describe the steps you would take to resolve a trade discrepancy. {#ex-28:-describe-the-steps-you-would-take-to-resolve-a-trad
+1638|## **Ex 29:** How do you handle trade allocations and post-trade activities?\*\* {#ex-29:-how-do-you-handle-trade-allocations-and-post-trade
+1645|## **Ex 30:** What types of risks are associated with trade execution and how do you mitigate them?\*\* {#ex-30:-what-types-of-risks-are-ass
+1652|## **Ex 31:** How do you monitor and manage operational risks in trade support? {#ex-31:-how-do-you-monitor-and-manage-operational-risks-in-
+1659|### **Ex 31.1 Trade support progression ?** {#ex-31.1-trade-support-progression-?}
+1667|## **Ex 32:** Describe your experience with trade order management systems (OMS) and execution management systems (EMS).\*\* {#ex-32:-descri
+1673|## **Ex 33:** Have you worked with any portfolio management software? Which ones and how did you use them?\*\* {#ex-33:-have-you-worked-with
+1677|## **Ex 34:** How do you handle communication between the front office and other departments such as compliance, risk, and settlements?\*\* 
+1685|## **Ex 35:** Give an example of a time when you had to explain a complex trading strategy to a non-technical audience. {#ex-35:-give-an-exa
+1690|# Settlement {#settlement}
+1692|## **Ex 36:** Can you walk us through the settlement process for different types of securities?\*\* {#ex-36:-can-you-walk-us-through-the-set
+1715|## **Ex 37:** What is the role of a custodian in the settlement process?\*\* {#ex-37:-what-is-the-role-of-a-custodian-in-the-settlement-proc
+1723|## **Ex 38**: What are the differences between different settlement systems like DTC, Euroclear, and Clearstream?\*\* {#ex-38:-what-are-the-
+1738|## **Ex 39:** Explain the concept of 'trade matching' and how it relates to settlements.\*\* {#ex-39:-explain-the-concept-of-'trade-matching
+1743|## **Ex 40:** What are some key regulations that affect the settlement process in asset management?\*\* {#ex-40:-what-are-some-key-regulatio
+1750|## **Ex 41:** How do you stay updated with changes {#ex-41:-how-do-you-stay-updated-with-changes}
+1761|## Ex 42: var (on the spot calc)  {#ex-42:-var-(on-the-spot-calc)}
+1765|## Ex 43: Coins flipped  {#ex-43:-coins-flipped}
+1769|## Ex 44: coin flipped  {#ex-44:-coin-flipped}
+1773|## Ex 45: 5 year plan {#ex-45:-5-year-plan}
+1789|## Ex 46: Patterns and signals:  {#ex-46:-patterns-and-signals:}
+1793|## Ex 47: Attribution:  {#ex-47:-attribution:}
+1815|## Ex 48: Why smaller company that empasizes innovation that a big bank? {#ex-48:-why-smaller-company-that-empasizes-innovation-that-a-big-b
+1842|## Ex 49: Why are you interested in the market? {#ex-49:-why-are-you-interested-in-the-market?}
+1846|## Ex 50: Question: what is the one thing you would impvoe?  {#ex-50:-question:-what-is-the-one-thing-you-would-impvoe?}
+1857|## Ex: 51: Fix protocol connectivity : CRD to OMS
+1887|### How you used skills specific applications: {#how-you-used-skills-specific-applications:}
+1970|# \*Questions to employer:  {#*questions-to-employer:}
+1993|### May ask: {#may-ask:}
+2001|# \*Salary:
+2025|## EX1: Answer to “what are you salary expectations”?  {#ex1:-answer-to-“what-are-you-salary-expectations”?}
+2029|## Ex2: we can offer you XXX, Would you accept that” {#ex2:-we-can-offer-you-xxx,-would-you-accept-that”}
+2033|## Ex3 we cannot provide this but the bonus is high”  {#ex3-we-cannot-provide-this-but-the-bonus-is-high”}
+2037|## Ex4 “why would we pay you”  {#ex4-“why-would-we-pay-you”}
+2041|# **\*Experience & Interview notes:**  {#*experience-&-interview-notes:}
+2064|## \*My roles answers:  {#*my-roles-answers:}
+2135|### Narrative of answers:  {#narrative-of-answers:}
+2278|# **\*Archive: My past projects database:**  {#*archive:-my-past-projects-database:}
+2280|### Example 1: OMST  {#example-1:-omst}
+2287|### Example 2: New markets  {#example-2:-new-markets}
+2297|### Example 3:  New instruments  {#example-3:-new-instruments}
+2307|### Example 4:  Working on insights projects  {#example-4:-working-on-insights-projects}
+2319|### Example 5:  Sales approach  {#example-5:-sales-approach}
+2335|### Example 6:  Trading; FIX protocol and TCA 	 {#example-6:-trading;-fix-protocol-and-tca}
+2345|### Example 7: Trading platform testing {#example-7:-trading-platform-testing}
+2352|### Example 8:  Metal and minind drilling mine development reach project  {#example-8:-metal-and-minind-drilling-mine-development-reach-proj
+2360|### Example 9 Healthcare- Strategy \-  Covid vaccine transportation {#example-9-healthcare--strategy---covid-vaccine-transportation}
+2367|### Example 10 Healthcate \- Research \- Covid 19 long term effect,  {#example-10-healthcate---research---covid-19-long-term-effect,}
+2374|###
+2376|### Example 11: Healthcare \- covid 19 supply and market regulation compliance in Vietnam.  {#example-11:-healthcare---covid-19-supply-and-m
+2378|### Example 12: Investment Platforms (private equity)  {#example-12:-investment-platforms-(private-equity)}
+2380|### Example 13: ESG in metal and mining  {#example-13:-esg-in-metal-and-mining}
+2382|### Example 14: Div alts process reviews {#example-14:-div-alts-process-reviews}
+2388|# **\*Specific roles** {#*specific-roles}
+3012|# **\*Questions:  past applications** {#*questions:-past-applications}
+3051|## Quotes & Guidance: {#quotes-&-guidance:}
+3068|### **Questions**: {#questions:}
+3109|#
+3111|# **\* Interviews technical questions:**  {#*-interviews-technical-questions:}
+3113|## **Python**  {#python}
+3184|## **SQL** {#sql}
+3378|## excel :  {#excel-:}
+3416|# **\*Other related roles:**  {#*other-related-roles:}
+3418|## Project/programme manager (tony luke) \- role  {#project/programme-manager-(tony-luke)---role}
+3431|# **\*Quant role**  {#*quant-role}
+3484|## **Market making path:**  {#market-making-path:}
+3493|#  \*Startup path:  {#*startup-path:}
+3506|# 2026 \- 2029 (32):
+3508|## **Path to Becoming a £250k+ Data Leader in Asset Management — Notes Summary**
+3510|### **Core mindset shift: from “data correctness” → “business impact”**
+3530|# **How Data Creates Business Value**
+3532|## **1\. AUM Growth (Winning More Assets)**
+3552|## **2\. Client Retention (Protecting Revenue)**
+3575|## **3\. Operating Cost Reduction**
+3598|## **4\. Investment Performance**
+3617|# **Questions Senior Data Leaders Ask**
+3636|# **Example for Schroders Role**
+3659|# **Why This Leads to Higher Compensation**
+3688|# **Career Development Advice for Schroders**
+3690|## **1\. Understand How Schroders Makes Money**
+3707|## **2\. Build Relationships**
+3720|## **3\. Become Fluent in Finance**
+3741|## **4\. Solve Expensive Problems**
+3759|## **5\. Learn Influence Without Authority**
+3778|## **6\. Become Cross-Business**
+3793|## **7\. Use AI as a Force Multiplier**
+3810|## **8\. Communicate Like an Executive**
+3830|## **9\. Maintain a “Brag Document”**
+3849|## **10\. Think Long-Term**
+3864|# **Weekly Habit**
+3874|# **Long-Term Goal**
+3902|# Small but confident diary

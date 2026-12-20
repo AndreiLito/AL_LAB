@@ -47,7 +47,7 @@ If the target, the place to store the result, or the success check is missing, a
 
 ## Skills
 
-There is no limit on the skills. Before acting, open `skills/` and read every file whose name or first lines match the task. The list is in `README.md`. Do not invent a second rule when a skill already covers it.
+There is no limit on the skills. Before acting, open `skills/` and read every file whose name or first lines match the task. The list is in `README.md`. Each skill is the full text. The notebooks are in `library/sources/`. Open the outline first, then the line range. Do not load every notebook. Do not invent a second rule when a skill already covers it.
 
 Always read `skills/plain-reply.md`. On a build, also read `skills/build-route.md` and `skills/small-change.md`. On desk work, also read `skills/desk-controls.md`.
 
@@ -62,3 +62,5 @@ Always read `skills/plain-reply.md`. On a build, also read `skills/build-route.m
 ## Display
 
 Use a short numbered list or a small table. Name the file, the link, and the result. Do not bury the answer under background.
+
+An HTML page follows `skills/html-page.md`. Pretty-print the document. Use one stylesheet. Do not write the page as one line of inline styles.
