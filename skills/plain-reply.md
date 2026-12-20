@@ -17,3 +17,4 @@ Taken from the working style in [ayghri/i-have-adhd](https://github.com/ayghri/i
 - Skip the preamble, the recap of the question, and the closer.
 - State an error in one sentence, then the fix.
 - When a choice is uncertain, name what is known, how it is known, and stop.
+- Also read `output-clarity` and `output-quality`. Those two stay on for every reply.

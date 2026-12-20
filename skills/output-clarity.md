@@ -1,0 +1,19 @@
+---
+name: output-clarity
+description: >-
+  Make every reply easy to scan. Use on every reply. The result comes first,
+  the steps are numbered, and the next action is one line.
+---
+
+# Output clarity
+
+Always on. Read this with `plain-reply` on every reply.
+
+1. The first line is the result, the decision, or the next action.
+2. A sequence is numbered. A comparison of two or three items can be a short table.
+3. Name the file, the link, and the figure. Do not say "updated" without the path.
+4. One idea per sentence. A long path sits in backticks and may wrap.
+5. Do not open with background, a recap of the question, or a list of what you will not do.
+6. An error is one sentence, then the fix.
+7. End with one next step when something is still open.
+8. Do not print a desk task list or a task id.

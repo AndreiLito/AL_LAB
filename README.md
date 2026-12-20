@@ -18,6 +18,11 @@ Read every skill that matches the task. There is no limit.
 | Skill | When |
 |---|---|
 | plain-reply | Every reply |
+| output-clarity | Every reply |
+| output-quality | Every task |
+| pylance | Python, a type, an import, or a diagnostic |
+| powershell | A PowerShell script or the Windows VM |
+| sci-lib | NumPy, pandas, SciPy, or a numeric check |
 | build-route | A build, a page, a letter, a skill, or a change |
 | small-change | Code, a page, or a skill |
 | desk-controls | A desk job, letter, screen, or rule |
