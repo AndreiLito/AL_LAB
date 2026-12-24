@@ -74,6 +74,21 @@ Read every skill that matches the task. There is no limit.
 | stack-pass | Review the desk and fix one gap |
 | token-reduction | Every coding task |
 | html-page | An HTML page, a market overview, or a desk note |
+| designed | A visual, a page, or a site |
+| orchestration | A multi-agent workflow |
+| update-knowledge | Data he passed, written into the matching note |
+| reuse | A tool, a piece of code, or a connection already there |
+| read-the-site | A site he can already open |
+| navigate-warehouse | How a warehouse table is executed |
+| cybersecurity | A security question about a system he owns |
+| claude-directory | Where a Claude or desk skill file lives |
+| industry-voice | A view from an investor on his list |
+| tech-industry-voice | A view from a named tech operator |
+| request-tracker | A request mapped to its files |
+| consistency-upgrades | A skill change spread to every copy |
+| feeds-back-to-source | A change written back to GitHub or Drive |
+| cv-edits | The CV matched to one posting |
+| personal-finance | Spending or saving. Figures stay on the Mac. |
 | google-drive | A Drive search, read, create, or move |
 | thesis | Whether a name is still a buy |
 | research | One new fact before a suggestion |

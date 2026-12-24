@@ -19,8 +19,9 @@ Read that sheet before naming a tool. The sheet wins if this skill is older.
 | Tab | Columns | What it is |
 |---|---|---|
 | Sheet1 | name, link, summary, tested?, applicability | Tools and sites |
-| github repos | repo link, comment | Repos he is still collecting |
-| skills | empty | Not the skill store. Skills live in `~/.cursor/skills` |
+| github repos | link, name, what it does | Repos already turned into skills |
+| Skills to add | name, what it shall do | Skills to create and install |
+| current skills | skill name, short description, on github? | Header only as of 24 Dec 2026 |
 
 `tested?` of `not` means it is not wired in. The sheet cells were not changed on 13 Dec 2026. A comment on the sheet holds the test. Do not install a row marked not unless he names it.
 

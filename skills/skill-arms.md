@@ -31,7 +31,20 @@ Do not clone a repo, install a package, or run a tool unless he asked for that i
 | A public page he can already open | `ultimate-web-scraper` |
 | Cloud layout, zero trust, a homelab | `clouds-against-humanity` |
 | How a public library works | `rea`, `reverse-engineer-anything` |
-| A security question about code he owns | `strix`, `small-change` |
+| A security question about code he owns | `strix`, `cybersecurity`, `small-change` |
+| A multi-agent workflow | `orchestration` |
+| A designed page or a site | `designed`, `html-page` |
+| Update a knowledge file from data he passed | `update-knowledge`, `knowledge-ready` |
+| Reuse a tool, code, or a connection | `reuse`, `tool-shelf` |
+| Read a site he can open | `read-the-site`, `ultimate-web-scraper` |
+| How a warehouse table is executed | `navigate-warehouse`, `core-books` |
+| Where a Claude or desk skill file lives | `claude-directory` |
+| A view from an investor on his list | `industry-voice`, `his-book` |
+| A view from a named tech operator | `tech-industry-voice` |
+| Track a request to its files | `request-tracker`, `consistency-of-outputs` |
+| Spread a skill change to every copy | `consistency-upgrades`, `feeds-back-to-source` |
+| Tailor the CV to a posting | `cv-edits`, `interview-answers` |
+| Spending, saving, or the finance app | `personal-finance`, `cost-of-living` |
 
 ## Bounds that stay on
 
