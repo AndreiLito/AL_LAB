@@ -53,3 +53,7 @@ Do not clone a repo, install a package, or run a tool unless he asked for that i
 - Do not run a pentest, write an exploit, or reverse a binary he does not own.
 - Do not capture a screen or a recording he did not ask to capture.
 - A check that could not run is named. It is not called a pass.
+
+## Always-on visual presentation
+
+Route every response through `skills/output-clarity.md`, including short replies. Apply its status labels, visual hierarchy and tracker guidance. Preserve the workspace's configured tracker and report unresolved items.
