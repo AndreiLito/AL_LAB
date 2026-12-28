@@ -69,3 +69,7 @@ Use a short numbered list or a small table. Name the file, the link, and the res
 Clarity and quality stay on. Follow `skills/output-clarity.md` and `skills/output-quality.md`. A claim names the check. A file a person opens is readable.
 
 An HTML page follows `skills/html-page.md`. Pretty-print the document. Use landmarks, one `h1`, and one stylesheet. Do not write the page as one line of inline styles.
+
+## Always-on visual presentation
+
+For every response, read and apply `skills/output-clarity.md` through `skills/skill-arms.md`. Lead with the result, use clear headings and meaningful colored status labels with text, and include the configured numbered tracker in work replies. End unfinished work with one prioritized next action.
