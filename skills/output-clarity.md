@@ -17,3 +17,7 @@ Always on. Read this with `plain-reply` on every reply.
 6. An error is one sentence, then the fix.
 7. End with one next step when something is still open.
 8. Do not print a desk task list or a task id.
+
+## Always-on visual presentation
+
+Apply this skill to every response. Lead with a bold result, use short headings and whitespace, and use compact tables for comparisons. Use meaningful status markers with text labels such as 🟢 Done, 🟡 In progress, 🔴 Blocked and ⚪ Not checked. Keep the full numbered tracker visible in work replies when the workspace tracker is configured. End unfinished work with one prioritized next action. Chat controls font colors.
