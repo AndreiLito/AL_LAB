@@ -33,3 +33,12 @@ the reply. A status change makes the row eligible for reporting again.
 Give a progress line with the total and counts of Done, Open and Blocked.
 Calculate counts from the full tracker. If the user requests the full history,
 show all rows.
+
+## Reporting helper
+
+When available, run `python3 scripts/report_tracker.py --tracker PATH` to
+select rows. Add `--record` immediately before replying to save the statuses
+included in the reply beside the tracker. Use `--full` when the user asks for
+the full history. If a completed item reopens, record its new status so a later
+completion can be reported again. Use the same selection rules manually when
+the helper is unavailable.
