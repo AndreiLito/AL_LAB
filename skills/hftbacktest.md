@@ -7,6 +7,13 @@ description: >-
 
 # HFT backtest
 
+## Availability
+
+🔴 Blocked locally as of 29 December 2026. The `hftbacktest` package is absent
+from the current Mac Python environment. The skill instructions are available.
+Check the target environment before running the tool. See [Skill availability](../SKILL-STATUS.md).
+
+
 Source: [nkaz001/hftbacktest](https://github.com/nkaz001/hftbacktest). It backtests with tick data, Level-2 and Level-3 books, queue position, and latency.
 
 1. Replay only.
