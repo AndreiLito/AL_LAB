@@ -7,6 +7,13 @@ description: >-
 
 # TimesFM
 
+## Availability
+
+🔴 Blocked locally as of 29 December 2026. The `timesfm` package is absent
+from the current Mac Python environment. The skill instructions are available.
+Check the target environment before running the tool. See [Skill availability](../SKILL-STATUS.md).
+
+
 Source: [google-research/timesfm](https://github.com/google-research/timesfm). TimesFM 3.0 forecasts univariate and multivariate series.
 
 Checked 20 December 2026. `timesfm` was not importable on the desk Python. Do not claim a forecast that was not run.
