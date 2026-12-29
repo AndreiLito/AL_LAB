@@ -28,3 +28,11 @@ Checked 20 December 2026. `pwsh` and `powershell` were not on the path. The Wind
 
 - Do not store a password in the script.
 - Do not run a destructive cmdlet without naming the target and stopping for approval when the action cannot be undone.
+
+## Long commands
+
+Set a deadline and a completion signal before starting a long command. Capture
+its output and exit code in a separate log. Read the failure output once and
+retry once when a specific fix is known. Run independent commands concurrently
+when appropriate. Stop only the process started for the task if its deadline
+expires, then report the outcome.

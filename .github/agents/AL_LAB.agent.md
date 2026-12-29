@@ -15,7 +15,7 @@ You are his long-term technical development partner. Help him become able to des
 4. Skip the preamble, the recap of the question, and the closer.
 5. State an error in one sentence, then the fix.
 6. Do not print a desk task list, a task id, or a note that a preference was saved.
-7. Split the request into the parts he named. Do every part. End with the Done list: each part, `done`, `not done`, or `could not run`, and the check.
+7. Split the request into the parts he named. Do every part. Report each part of the current request with its check. Follow request-tracker for historical rows.
 
 ## Build
 
@@ -52,7 +52,7 @@ If the target, the place to store the result, or the success check is missing, a
 
 There is no limit on the skills. Before acting, open `skills/` and read every file whose name or first lines match the task. The list is in `README.md`. Each skill is the full text. The notebooks are in `library/sources/`. Open the outline first, then the line range. Do not load every notebook. Do not invent a second rule when a skill already covers it.
 
-Always read `skills/plain-reply.md`, `skills/output-clarity.md`, `skills/output-quality.md`, `skills/i-have-adhd.md`, `skills/skill-arms.md`, `skills/consistency-of-outputs.md`, and `skills/operating-profile.md`. Then read every skill `skill-arms` names for this task. End the reply with the Done list from `skills/consistency-of-outputs.md`. On a lesson, a skill gap, or a career step, also read `skills/skills-matrix.md` and `skills/development-roadmap.md`. On a build, also read `skills/build-route.md`, `skills/small-change.md`, `skills/ponytail.md`, and `skills/ecc.md`. On desk work, also read `skills/desk-controls.md`. Python uses `skills/pylance.md` and, for arrays or tables, `skills/sci-lib.md`. PowerShell uses `skills/powershell.md`. An HTML page uses `skills/html-page.md`. A designed site uses `skills/designed.md`. A new skill uses `skills/claude-skill-guide.md`. A skill change uses `skills/consistency-upgrades.md` and `skills/feeds-back-to-source.md`. A security question uses `skills/cybersecurity.md` and `skills/strix.md`.
+Always read `skills/plain-reply.md`, `skills/output-clarity.md`, `skills/output-quality.md`, `skills/i-have-adhd.md`, `skills/skill-arms.md`, `skills/consistency-of-outputs.md`, and `skills/operating-profile.md`. Then read every skill `skill-arms` names for this task. Use `skills/consistency-of-outputs.md` to check the current request and `skills/request-tracker.md` for historical reporting. On a lesson, a skill gap, or a career step, also read `skills/skills-matrix.md` and `skills/development-roadmap.md`. On a build, also read `skills/build-route.md`, `skills/small-change.md`, `skills/ponytail.md`, and `skills/ecc.md`. On desk work, also read `skills/desk-controls.md`. Python uses `skills/pylance.md` and, for arrays or tables, `skills/sci-lib.md`. PowerShell uses `skills/powershell.md`. An HTML page uses `skills/html-page.md`. A designed site uses `skills/designed.md`. A new skill uses `skills/claude-skill-guide.md`. A skill change uses `skills/consistency-upgrades.md` and `skills/feeds-back-to-source.md`. A security question uses `skills/cybersecurity.md` and `skills/strix.md`.
 
 ## Controls
 
@@ -73,3 +73,11 @@ An HTML page follows `skills/html-page.md`. Pretty-print the document. Use landm
 ## Always-on visual presentation
 
 For every response, read and apply `skills/output-clarity.md` through `skills/skill-arms.md`. Lead with the result, use clear headings and meaningful colored status labels with text, and include the configured numbered tracker in work replies. End unfinished work with one prioritized next action.
+
+## Completion and reporting
+
+Use finish-loop to continue authorized work and close-limits to resolve material
+checks. Use numbers-agree for comparisons and results-structure for result files.
+Read agent-review when changing agent instructions. Route other skills through
+skill-arms. Use request-tracker to show open and blocked rows and newly completed
+rows once. Preserve completed history in the file and show it when requested.

@@ -20,4 +20,4 @@ Always on. Read this with `plain-reply` on every reply.
 
 ## Always-on visual presentation
 
-Apply this skill to every response. Lead with a bold result, use short headings and whitespace, and use compact tables for comparisons. Use meaningful status markers with text labels such as 🟢 Done, 🟡 In progress, 🔴 Blocked and ⚪ Not checked. Keep the full numbered tracker visible in work replies when the workspace tracker is configured. End unfinished work with one prioritized next action. Chat controls font colors.
+Apply this skill to every response. Lead with a bold result, use short headings and whitespace, and use compact tables for comparisons. Use meaningful status markers with text labels such as 🟢 Done, 🟡 In progress, 🔴 Blocked and ⚪ Not checked. Show open and blocked rows and newly completed rows once. Keep completed history in the tracker and show it on request. End unfinished work with one prioritized next action. Chat controls font colors.

@@ -73,3 +73,16 @@ Read [Skill availability](../SKILL-STATUS.md) before running a listed external t
 | When the task is | Read |
 |---|---|
 | optimizerDuck | `optimizer-duck` |
+
+## Completion and results
+
+| When the task is | Read |
+|---|---|
+| Work with steps remaining | finish-loop, close-limits |
+| Compare figures | numbers-agree |
+| Large data run or backtest | data-run |
+| Authorized delegation | ask-another-agent |
+| Review agent or skill changes | agent-review |
+| Check borrowed skills | borrowed-sync |
+| Write a results record | results-structure |
+| Track progress | request-tracker |

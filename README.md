@@ -119,3 +119,10 @@ See `WHERE.md`.
 ## Skill availability
 
 See [Skill availability](SKILL-STATUS.md) for tools blocked in the current Mac environment and the reasons.
+
+## Completion and reporting
+
+The skills close-limits, numbers-agree, finish-loop, data-run, ask-another-agent,
+agent-review, borrowed-sync and results-structure are routed by skills/skill-arms.md.
+The tracker retains all history. Replies show open and blocked rows and newly
+completed rows once, unless the user requests the full tracker.

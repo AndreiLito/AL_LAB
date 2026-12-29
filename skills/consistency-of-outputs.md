@@ -22,7 +22,7 @@ The Drive sheet `tools backlog` names the same rule: all request put through act
 
 ## After the work
 
-End the reply with this list. It is the check. It is not a recap of the question.
+Check every part of the current request. Report its result and remaining work. Follow request-tracker reporting rules for historical rows, omitting unchanged Done rows already shown.
 
 ```
 Done

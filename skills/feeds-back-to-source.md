@@ -17,3 +17,11 @@ Source row: tools backlog, Skills to add, "feeds back to source".
 5. Commit and push only when he asked to update that GitHub repo.
 
 Do not copy a spending figure into GitHub. Do not move a Drive original off Drive. `drive-home` names the folder.
+
+## Remote state
+
+Read the current remote head and the files to be changed before writing.
+Compare them with the last confirmed state. If a file changed, reconcile the
+changes before writing and preserve unrelated work. Use the current file SHA
+when the interface supports it. Read changed files back from the remote and
+compare them with the intended content. Record the resulting commit.

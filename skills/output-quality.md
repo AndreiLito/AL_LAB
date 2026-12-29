@@ -18,4 +18,16 @@ Always on. A short reply can still be unfinished.
 6. The same path, link, and rule match across AL_LAB, the desk repo, the migration repo, and Drive.
 7. Do not write a secret into a reply, a commit, or a shared file.
 8. No order is sent.
-9. End with the Done list from `consistency-of-outputs`. A part he named is not done until that line says so.
+9. Check every part of the current request with `consistency-of-outputs`. Follow `request-tracker` for historical rows.
+
+## Evidence for claims
+
+For each material figure, rule or file, identify the result as Corrected,
+Validated or Not validated when that distinction helps the reader.
+
+- Corrected gives the old value, new value and cause.
+- Validated names the source and comparison, including any gap.
+- Not validated gives the reason and closes the gap when an authorized check can do so.
+
+State material changes to figures or methods explicitly. Use close-limits for
+unresolved checks and numbers-agree for comparisons.
