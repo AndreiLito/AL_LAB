@@ -65,3 +65,11 @@ Route every response through `skills/output-clarity.md`, including short replies
 | Computer or graphics workload efficiency | `efficeni-comptue-use` |
 | Reducing unnecessary browser use | `reduce-chrome-reliance` |
 | Reusing code or shared functions | `reusable-core-code` |
+
+## Skill availability
+
+Read [Skill availability](../SKILL-STATUS.md) before running a listed external tool. If its prerequisite is unavailable in the target environment, report the blocker and use the skill as reference only. Update the register after a focused successful run.
+
+| When the task is | Read |
+|---|---|
+| optimizerDuck | `optimizer-duck` |
