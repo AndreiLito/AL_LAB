@@ -10,7 +10,6 @@ current Mac environment. Skill instructions remain available for planning.
 | [HFTBacktest](skills/hftbacktest.md) | 🔴 Blocked locally | Package absent from the current Python |
 | [NautilusTrader](skills/nautilus-trader.md) | 🔴 Blocked locally | Package absent from the current Python |
 | [optimizerDuck](skills/optimizer-duck.md) | 🔴 Blocked on this Mac | Windows utility |
-| [SKfolio](skills/skfolio.md) | 🟢 Local sample passed | Synthetic MeanRisk fit returned weights summing to 1.0 |
 
 ## Reading the labels
 
