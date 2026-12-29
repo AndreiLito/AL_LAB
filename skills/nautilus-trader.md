@@ -7,6 +7,13 @@ description: >-
 
 # NautilusTrader
 
+## Availability
+
+🔴 Blocked locally as of 29 December 2026. The `nautilus_trader` package is absent
+from the current Mac Python environment. The skill instructions are available.
+Check the target environment before running the tool. See [Skill availability](../SKILL-STATUS.md).
+
+
 Source: [nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader). Rust engine, Python control plane, research and deterministic simulation.
 
 Checked 20 December 2026. `nautilus_trader` was not importable on the desk Python.
