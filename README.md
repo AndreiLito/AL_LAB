@@ -115,3 +115,7 @@ Spending figures stay on the Mac. They are not in this repository.
 ## Where
 
 See `WHERE.md`.
+
+## Skill availability
+
+See [Skill availability](SKILL-STATUS.md) for tools blocked in the current Mac environment and the reasons.
