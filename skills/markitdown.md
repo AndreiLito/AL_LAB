@@ -7,6 +7,13 @@ description: >-
 
 # MarkItDown
 
+## Availability
+
+🔴 Blocked locally as of 29 December 2026. The `markitdown` package is absent
+from the current Mac Python environment. The skill instructions are available.
+Check the target environment before running the tool. See [Skill availability](../SKILL-STATUS.md).
+
+
 Source: [microsoft/markitdown](https://github.com/microsoft/markitdown).
 
 Checked 20 December 2026. `markitdown` was not importable on the desk Python `/usr/local/bin/python3`. If it is still missing, read the file another way and say the convert did not run.
