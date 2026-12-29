@@ -57,3 +57,11 @@ Do not clone a repo, install a package, or run a tool unless he asked for that i
 ## Always-on visual presentation
 
 Route every response through `skills/output-clarity.md`, including short replies. Apply its status labels, visual hierarchy and tracker guidance. Preserve the workspace's configured tracker and report unresolved items.
+
+## Reuse and computer tasks
+
+| When the task is | Read |
+|---|---|
+| Computer or graphics workload efficiency | `efficeni-comptue-use` |
+| Reducing unnecessary browser use | `reduce-chrome-reliance` |
+| Reusing code or shared functions | `reusable-core-code` |
